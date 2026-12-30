@@ -21,6 +21,9 @@ flowchart LR
     D -->|score 60 or more| E[Alert with ATT&CK IDs]
 ```
 
+## Demo video 
+    https://github.com/user-attachments/assets/2941ab55-c5b1-42cb-a879-5fc0a8ae5579
+    
 ## Screenshots
 
 <table>
