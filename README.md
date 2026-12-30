@@ -22,7 +22,7 @@ flowchart LR
 ```
 
 ## Demo video 
-    https://github.com/user-attachments/assets/2941ab55-c5b1-42cb-a879-5fc0a8ae5579
+https://github.com/user-attachments/assets/2941ab55-c5b1-42cb-a879-5fc0a8ae5579
     
 ## Screenshots
 
